@@ -1,9 +1,10 @@
 #EXTM3U x-tvg-url="https://epg.pw/xmltv/epg_lite.xml"
 #EXTINF:-1 tvg-name="翡翠台" tvg-id="368366" tvg-country="香港" tvg-language="香港" tvg-logo="https://epg.pw/media/images/channel/2023/07/20/large/20230720173151124119_90.png" group-title="香港",翡翠台
-
+http://cdn5.163189.xyz/163189/fct
 https://10.fast.hidns.vip/163189/fct/
 http://211.97.63.3:3443/hls/541/index.m3u8  
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
+http://caonima.898757.xyz/l/HvDtxkzw6ZxnJVlQX0N--WVH-_URUDs3nb_qIa7sgHy2GBvmaWRtX72P08dKrkkc/index.m3u8
 
 #EXTINF:-1 tvg-name="無線新聞台" tvg-id="368363" tvg-country="香港" tvg-language="香港" tvg-logo="https://epg.pw/media/images/channel/2023/07/20/large/20230720192239085500_67.png" group-title="香港",无线新闻台
 
@@ -47,7 +48,9 @@ https://cdn3.indevs.in/stream/tvb/fct4k/
 https://cdn3.indevs.in/stream/tvb/fct/
 
 https://iptv.yang-1989.xyz/hk/fpadfc.m3u8
-
+http://cdn5.163189.xyz/163189/fct
+http://cdn5.163189.xyz/163189/fct2
+http://cdn5.163189.xyz/163189/fctvtt
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3
 http://r.jdshipin.com/GeWKr?id=fct406
 http://r.jdshipin.com/GeWKr
@@ -65,8 +68,8 @@ https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
 
 http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 http://211.97.63.3:3443/hls/541/index.m3u8
-
-
+http://caonima.898757.xyz/l/HvDtxkzw6ZxnJVlQX0N--WVH-_URUDs3nb_qIa7sgHy2GBvmaWRtX72P08dKrkkc/index.m3u8
+http://cdn5.163189.xyz/163189/fct4k
 
 
 
@@ -81,6 +84,8 @@ https://cdn.qd.je/163189/wxxw
 https://cdn6.123.rr.kg/163189/wxxw
 https://cdn6.cc.cd/163189/wxxwt
 https://cdn6.cc.cd/163189/wxxw
+http://cdn5.163189.xyz/163189/wxxw
+http://cdn5.163189.xyz/163189/wxxwt
 
 https://iptv.yang-1989.xyz/hk/659axy.m3u8
 https://cdn6.123.rr.kg/163189/wxxwt
@@ -88,8 +93,9 @@ http://r.jdshipin.com/CkuBd
 https://php.946985.filegear-sg.me/tvbnews.php?id=c
 https://php.946985.filegear-sg.me/tvbnews.php?id=inews
 https://ktpremium.world/live/LT1976F/A9177/492389.ts
-
-
+https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
+http://caonima.898757.xyz/l/6FcD7JoTP1x6pd2oK23az21I0ldDva1sx5-FmuxGa3O1fQE7MvvcdRvvY3tby-7C/index.m3u8
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
 https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
 http://ysift55.xyz/WJ74AC4SRKQQYR7/pahruAQRs8/616461
 http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:72:F3:F0&stream=153399
@@ -187,7 +193,7 @@ https://cdn.qd.je/163189/gdzj
 https://cdn.123.rr.kg/163189/gdzj
 https://2.fast.hidns.vip/163189/gdzj
 http://cdn2.123.rr.kg/163189/gdzj
-
+http://cdn5.163189.xyz/163189/gdzj
 http://107.150.60.122/live/gdzj.m3u8
 http://198.204.228.26/live/gdzj.m3u8
 http://192.151.150.154/live/gdzj.m3u8
@@ -234,6 +240,7 @@ http://198.204.228.26/live/gdty.m3u8
 http://107.150.60.122/live/gdty.m3u8
 http://192.151.150.154/live/gdty.m3u8
 http://45.192.97.170:8880/play/1318.m3u8
+http://cdn5.163189.xyz/163189/gdty
 
 #EXTINF:-1 tvg-name="廣東新聞" tvg-logo="https://epg.pw/media/images/channel/2024/01/14/large/20240114131740840005_79.png" group-title="广东",[AA]广东新闻
 
