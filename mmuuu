@@ -1,6 +1,7 @@
 #EXTM3U x-tvg-url="https://epg.pw/xmltv/epg_lite.xml"
 #EXTINF:-1 tvg-name="翡翠台" tvg-id="368366" tvg-country="香港" tvg-language="香港" tvg-logo="https://epg.pw/media/images/channel/2023/07/20/large/20230720173151124119_90.png" group-title="香港",翡翠台
 http://cdn5.163189.xyz/163189/fct
+http://cdn5.163189.xyz/163189/fct2
 https://10.fast.hidns.vip/163189/fct/
 http://211.97.63.3:3443/hls/541/index.m3u8  
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
@@ -32,7 +33,6 @@ http://caonima.898757.xyz/l/HvDtxkzw6ZxnJVlQX0N--WVH-_URUDs3nb_qIa7sgHy2GBvmaWRt
 #EXTINF:-1 tvg-name="CCTV16" tvg-id="379031" tvg-country="中國大陸" tvg-language="國語" tvg-logo="https://od.lk/d/ODZfNzEzNDc4NDdf/CCTV16.png" group-title="央视",CCTV16 奥运
 #EXTINF:-1 tvg-name="翡翠台" tvg-logo="https://epg.pw/media/images/channel/2023/07/20/large/20230720173151124119_90.png" group-title="香港",[AA]翡翠台
 http://r.jdshipin.com/n90gt
-http://cc.123.rr.kg/163189/fct
 https://cdn.qd.je/163189.php?id=fct
 https://cdn.qd.je/163189.php?id=fct2
 https://cdn.qd.je/163189/fct
@@ -41,11 +41,10 @@ https://cdn.qd.je/163189/fctvtt
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct4
 https://cdn.qd.je/163189.php?id=fct4k
 https://cdn.qd.je/163189/fct4k
-https://cdn6.123.rr.kg/163189/fct
 https://cdn6.cc.cd/163189/fct
 http://r.jdshipin.com/62WM7
-https://cdn3.indevs.in/stream/tvb/fct4k/
 https://cdn3.indevs.in/stream/tvb/fct/
+https://cdn3.indevs.in/stream/tvb/fct4k/
 
 https://iptv.yang-1989.xyz/hk/mf28mx.m3u8
 http://cdn5.163189.xyz/163189/fct
@@ -55,52 +54,38 @@ http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3
 http://r.jdshipin.com/GeWKr?id=fct406
 http://r.jdshipin.com/GeWKr
 https://10.fast.hidns.vip/163189/fct/
-http://cdn3.123.rr.kg/stream/tvb/fct/
-http://cdn10.123.rr.kg/163189/fct/
 http://r.jdshipin.com/qrfbg
 https://php.jdshipin.com:2096/TVOD/iptv.php?id=fct2
-
-https://cdn3.indevs.in/stream/tvb/fct/
-http://cdn5.163189.xyz/163189/fct2
 https://cdn3.indevs.in/stream/tvb/fct/stream_0.php?u=admin&p=69fe3eb1f0b037bc2479cb4fbd56551848343f071f939422ef250f04f68b4cee&uid=
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
 https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
 
-http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
-http://211.97.63.3:3443/hls/541/index.m3u8
-http://caonima.898757.xyz/l/HvDtxkzw6ZxnJVlQX0N--WVH-_URUDs3nb_qIa7sgHy2GBvmaWRtX72P08dKrkkc/index.m3u8
+
+
+
 http://cdn5.163189.xyz/163189/fct4k
-
-
-
+https://cdn3.indevs.in/stream/tvb/fct/
+http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 
 
 #EXTINF:-1 tvg-name="無線新聞台" tvg-logo="https://epg.pw/media/images/channel/2023/07/20/large/20230720192239085500_67.png" group-title="香港",[AA]无线新闻台
-http://cc.123.rr.kg/163189/wxxw
-http://cc.123.rr.kg/163189/wxxwt
 https://cdn.qd.je/163189.php?id=wxxw
 https://cdn.qd.je/163189/wxxwt
 https://cdn.qd.je/163189/wxxw
-https://cdn6.123.rr.kg/163189/wxxw
 https://cdn6.cc.cd/163189/wxxwt
 https://cdn6.cc.cd/163189/wxxw
 http://cdn5.163189.xyz/163189/wxxw
 http://cdn5.163189.xyz/163189/wxxwt
 
 https://iptv.yang-1989.xyz/hk/rhws3m.m3u8
-https://cdn6.123.rr.kg/163189/wxxwt
 http://r.jdshipin.com/CkuBd
 https://php.946985.filegear-sg.me/tvbnews.php?id=c
 https://php.946985.filegear-sg.me/tvbnews.php?id=inews
-https://ktpremium.world/live/LT1976F/A9177/492389.ts
-https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
-http://caonima.898757.xyz/l/6FcD7JoTP1x6pd2oK23az21I0ldDva1sx5-FmuxGa3O1fQE7MvvcdRvvY3tby-7C/index.m3u8
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
 https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
-http://ysift55.xyz/WJ74AC4SRKQQYR7/pahruAQRs8/616461
 http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:72:F3:F0&stream=153399
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58592.ts
-http://iactive-clink.com:8081/live/yifaTV-007.m3u8
+
+
 
 #EXTINF:-1 tvg-name="TVB Plus" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TVBPLUS.png" group-title="香港",[AA]TVB Plus
 https://cdn.qd.je/163189/tvbpvtt
